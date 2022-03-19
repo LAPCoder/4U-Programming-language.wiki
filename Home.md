@@ -4,9 +4,7 @@ Here is the wiki!
 
 # How to use 4u ?
 
-You must have ```gcc```, ```bison``` or ```yacc```, ```flex``` or ```lex``` and ```glib``` for modify.
-If you want not modify, you must have ```gcc```, and go to step 1, 5, 6 and 7.
-If you want execute example-program, just go to step 1 and 7.
+You must have ```gcc```, ```bison``` or ```yacc```, ```flex``` or ```lex``` and ```glib``` execute.
 
 ## 1: Go to your directory
 
@@ -16,7 +14,7 @@ On Windows, enter this command:
 ```batch
 cd <directory name>
 ```
-\<directory name\> is the directory where you installed folder "4u vX.X.X" (X.X.X is your version number).
+`<directory name>` is the directory where you installed folder "4u vX.X.X" (X.X.X is your version number).
 It's like ```C:\Users\user\Documents\4U\4U 0.0.0```
 
 ### Linux
@@ -25,7 +23,7 @@ On Linux, enter this command:
 ```bash
 cd <directory name>
 ```
-\<directory name\> is the directory where you installed folder "4u vX.X.X" (X.X.X is your version number).
+`<directory name>` is the directory where you installed folder "4u vX.X.X" (X.X.X is your version number).
 It's like ```/home/user/Documents/4U/4U\ 0.0.0``` (for with space enter ```\ ```).
 
 ## 2: Compile the lexical analyzer
@@ -54,7 +52,7 @@ Enter this command (if you use ```gcc```) in a terminal (CMD):
 ```bash
 ./4u program.4u
 ```
-\<program.4u\> is the name of your program.
+`<program.4u>` is the name of your program.
 
 ## 6: Compile the program
 
@@ -62,7 +60,7 @@ Enter this command:
 ```bash
 gcc program.c
 ```
-\<program.c\> is the name of your program (compiled).
+`<program.c>` is the name of your program (compiled).
 
 ## 7: Compile the program
 
